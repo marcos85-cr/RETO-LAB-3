@@ -1,0 +1,7 @@
+{
+  "name": "RETO-LAB-3",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
